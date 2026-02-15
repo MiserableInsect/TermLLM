@@ -5,7 +5,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/Start-End/TermLLM.git
+git clone https://github.com/MiserableInsect/TermLLM.git
 cd TermLLM
 go build -o termllm
 ./termllm
